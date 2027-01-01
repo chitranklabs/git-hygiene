@@ -9,7 +9,7 @@ overrides:
   markdown-it: '^15.0.3'
   # Patched transitive versions for advisories detected by the CI OSV scan.
   'brace-expansion@5.0.9': '5.1.4'
-  'cross-spawn@>=7.0.0 <7.1.1': '7.1.1'
+  'cross-spawn@>=7.0.0 <7.1.1': '8.0.0'
   'katex@0.16.47': '0.19.1'
   'sharp@0.35.4': '0.35.6'
   'shell-quote@1.10.0': '1.12.0'
